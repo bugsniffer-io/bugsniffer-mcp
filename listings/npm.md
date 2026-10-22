@@ -16,7 +16,7 @@ Changing the name means updating `package.json` `name`, `server.json` `packages[
 **Steps (Mark):**
 ```bash
 npm adduser                    # brand account, e.g. bugsniffer, with support@bugsniffer.io; turn on 2FA
-cd ~/dev/personal/bugsniffer-mcp
+cd ~/dev/bugsniffer/mcp
 npm view bugsniffer            # still 404?
 npm publish --access public    # runs build + tests first
 ```

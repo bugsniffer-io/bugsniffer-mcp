@@ -13,7 +13,7 @@ Smithery now lists local stdio servers as **MCPB bundles** (URL publishing needs
 
 **Steps (Mark):**
 ```bash
-cd ~/dev/personal/bugsniffer-mcp
+cd ~/dev/bugsniffer/mcp
 npm run build
 rm -rf node_modules && npm ci --omit=dev     # bundle ships prod deps only
 npx -y @anthropic-ai/mcpb pack . bugsniffer.mcpb
