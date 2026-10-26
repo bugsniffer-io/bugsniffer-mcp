@@ -7,7 +7,7 @@ Submit through the "Submit" / "New MCP" form on cursor.directory (sign in with t
 **Description:**
 AI-run QA for vibe-coded apps, inside Cursor. Ask "sniff my app" after you deploy and Bugsniffer loads your homepage once, like a visitor would, then returns a score out of 100, the findings as JSON (console errors, failed requests, broken links, speed, mobile layout, accessibility, SEO) and a fix prompt Cursor can act on straight away. Fix, redeploy, re-sniff, watch the number go up.
 
-Free key at https://bugsniffer.io/score/api-key (30 sniffs a day). Paid Smoke and Deep runs test signup, login, forms and checkout.
+Free key at https://bugsniffer.io/score/api-key (10 sniffs a day). Paid Smoke (US$29) and Deep (US$199) runs cover focused public journeys and broader logged-in workflows with disclosed coverage limits.
 
 We test the back end. Literally.
 

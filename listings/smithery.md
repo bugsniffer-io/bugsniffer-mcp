@@ -7,7 +7,7 @@ Smithery now lists local stdio servers as **MCPB bundles** (URL publishing needs
 **Server id:** `bugsniffer/bugsniffer`
 **Display name:** Bugsniffer
 **Description:** Free Sniff Score for your deployed web app: score, findings and a fix prompt your agent can act on.
-**Long description:** AI-run QA for vibe-coded apps. Bugsniffer loads your public homepage once, like a visitor would, and hands your agent a score out of 100, a verdict, structured findings (console errors, failed requests, broken links, speed, mobile layout, accessibility, SEO) and a fix prompt. Fix, redeploy, re-sniff. Free key at https://bugsniffer.io/score/api-key, 30 sniffs a day. Need signup, login, forms and checkout tested? Smoke ($149) and Deep ($349) do the rest.
+**Long description:** AI-run QA for vibe-coded apps. Bugsniffer loads your public homepage once, like a visitor would, and hands your agent a score out of 100, a verdict, structured findings (console errors, failed requests, broken links, speed, mobile layout, accessibility, SEO) and a fix prompt. Fix, redeploy, re-sniff. Free key at https://bugsniffer.io/score/api-key, 10 sniffs a day. Need public journeys or logged-in workflows tested? Smoke (US$29) and Deep (US$199) add human-approved reports with screenshots, repro steps and disclosed coverage gaps.
 **Categories/tags:** Developer Tools, Testing, Web, Monitoring
 **Config:** one secret field, "Bugsniffer API key" (`api_key`), required.
 

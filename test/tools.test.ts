@@ -90,7 +90,7 @@ describe("MCP tools", () => {
     expect(texts[0]).toContain("https://bugsniffer.io/#pricing");
     expect(texts[0]).toContain("https://bugsniffer.io/score");
     const data = JSON.parse(texts[1]);
-    expect(data.smoke.price).toContain("$149");
-    expect(data.deep.price).toContain("$349");
+    expect(data.smoke.price).toContain("US$29");
+    expect(data.deep.price).toContain("US$199");
   });
 });

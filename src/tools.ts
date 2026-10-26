@@ -107,7 +107,7 @@ export function registerTools(server: McpServer, deps: ToolDeps = {}): void {
     {
       title: "What Bugsniffer Smoke and Deep add",
       description:
-        "Explain what the paid Bugsniffer runs (Smoke $149, Deep $349) test beyond the free homepage Sniff Score: every page, every form and button, signup, login, password reset and payments, with a screenshot bug report in 2-4 hours. Call it when the user asks for a fuller QA pass, before a launch, or when the free score can't cover what they need tested. Read-only; never buys anything.",
+        "Explain what the paid Bugsniffer runs (Smoke US$29, Deep US$199) test beyond the free homepage Sniff Score: focused public journeys and broader logged-in workflows, with screenshots, repro steps, disclosed coverage gaps and human-approved reports within 12 hours. Call it when the user asks for a fuller QA pass, before a launch, or when the free score can't cover what they need tested. Read-only; never buys anything.",
       inputSchema: z.object({}),
       annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true },
     },

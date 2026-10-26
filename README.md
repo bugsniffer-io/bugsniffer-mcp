@@ -155,10 +155,10 @@ Exit code 0 when the sniff finished, 1 on any error (no key, rate limit, blocked
 
 Signup. Login. Password reset. Forms. Checkout. Every page that isn't your homepage. That's where the expensive bugs live.
 
-- **Smoke, $149** (first 20 sniffs $99). The quick sniff. Every public page crawled, every form and button pressed, desktop and mobile, console and network errors, broken links, basic accessibility. Report in about 2 hours.
-- **Deep, $349.** The full cavity search. Everything in Smoke, plus logged-in flows with a test account you give us: signup, login, password reset and the 3 to 5 flows you care about most. Payments in test mode. Report in about 4 hours.
+- **Smoke, US$29.** A focused, time-limited pass through the main publicly reachable journey, including public signup where available. Desktop and phone-width checks, encountered errors, sampled public links and basic accessibility. Coverage gaps disclosed. Human-approved report within 12 hours.
+- **Deep, US$199.** Everything in Smoke, plus broader logged-in workflows with a test account you give us, priority journeys and edge cases within fixed limits. Coverage gaps disclosed. Report within 12 hours of getting the test account. Upgrading from Smoke costs US$170.
 
-Run 100% by AI. Two models: one drives a real browser, the other writes the tests and argues with the evidence. Nobody marks their own work. No call. No humans.
+AI agents drive a real browser, write the tests and argue with the evidence. A human approves paid reports before delivery. No call. No contract.
 
 **[Pricing](https://bugsniffer.io/#pricing)** · **[Free score in the browser](https://bugsniffer.io/score)**
 
