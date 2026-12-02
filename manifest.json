@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "bugsniffer",
   "display_name": "Bugsniffer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Free Sniff Score for your deployed web app: score, findings and a fix prompt your agent can act on.",
-  "long_description": "Bugsniffer is AI-run QA for vibe-coded apps. This server loads your public homepage once, like a visitor would, and returns a score out of 100, a verdict, structured findings (console errors, failed requests, broken links, speed, mobile layout, accessibility, SEO) and a fix prompt. Fix, redeploy, re-sniff. Free keys get 10 sniffs a day. Paid Smoke and Deep runs cover focused public journeys and broader logged-in workflows with disclosed coverage limits.",
+  "long_description": "Bugsniffer is AI-run QA for vibe-coded apps plus 24/7 website monitoring. This server loads your public homepage once, like a visitor would, and returns a score out of 100, a verdict, structured findings (console errors, failed requests, broken links, speed, mobile layout, accessibility, SEO) and a fix prompt. Fix, redeploy, re-sniff. Free keys get 10 sniffs a day. Watchdog offers 14 days free (no card) from any free score or US$9/mo full monitoring, and paid Smoke/Deep runs cover focused public journeys and broader logged-in workflows with disclosed coverage limits.",
   "author": {
     "name": "Bugsniffer",
     "email": "support@bugsniffer.io",
@@ -32,7 +32,7 @@
   "tools": [
     { "name": "sniff_score", "description": "Score a deployed web app's homepage and return findings plus a fix prompt" },
     { "name": "get_sniff_result", "description": "Fetch an earlier Sniff Score by id" },
-    { "name": "bugsniffer_upgrade_info", "description": "What the paid Smoke and Deep QA runs add" }
+    { "name": "bugsniffer_upgrade_info", "description": "What Watchdog, Watchdog Pro, Smoke and Deep add (plus DIY monitoring trade-offs)" }
   ],
   "keywords": ["qa", "testing", "web", "lighthouse", "vibe-coding", "bugs"],
   "license": "MIT",

@@ -84,13 +84,24 @@ describe("MCP tools", () => {
     expect(texts[0]).toContain("timeout loading page");
   });
 
-  it("bugsniffer_upgrade_info links pricing and the free score", async () => {
+  it("bugsniffer_upgrade_info links watchdog, pricing and the free score with Watchdog, DIY trade-offs, Smoke and Deep", async () => {
     const client = await connect(scriptedFetch([{}]).fetch);
     const { texts } = await call(client, "bugsniffer_upgrade_info");
+    expect(texts[0]).toContain("https://bugsniffer.io/watchdog");
     expect(texts[0]).toContain("https://bugsniffer.io/#pricing");
     expect(texts[0]).toContain("https://bugsniffer.io/score");
+    expect(texts[0]).toContain("14 days");
+    expect(texts[0]).toContain("US$9");
+    expect(texts[0]).toContain("US$29");
+    expect(texts[0]).toContain("US$199");
+    expect(texts[0].replace(/not a security scan/gi, "")).not.toMatch(/\bsafe\b|secur|protect|pentest/i);
     const data = JSON.parse(texts[1]);
+    expect(data.watchdog.price).toContain("14 days free");
+    expect(data.watchdog.price).toContain("US$9");
+    expect(data.watchdog_pro.price).toContain("US$29");
+    expect(data.why_buy_not_diy.length).toBeGreaterThanOrEqual(4);
     expect(data.smoke.price).toContain("US$29");
     expect(data.deep.price).toContain("US$199");
+    expect(texts[1].replace(/not a security scan/gi, "")).not.toMatch(/\bsafe\b|secur|protect|pentest/i);
   });
 });

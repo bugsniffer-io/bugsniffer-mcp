@@ -105,9 +105,9 @@ export function registerTools(server: McpServer, deps: ToolDeps = {}): void {
   server.registerTool(
     "bugsniffer_upgrade_info",
     {
-      title: "What Bugsniffer Smoke and Deep add",
+      title: "What Bugsniffer Watchdog, Smoke and Deep add",
       description:
-        "Explain what the paid Bugsniffer runs (Smoke US$29, Deep US$199) test beyond the free homepage Sniff Score: focused public journeys and broader logged-in workflows, with screenshots, repro steps, disclosed coverage gaps and human-approved reports within 12 hours. Call it when the user asks for a fuller QA pass, before a launch, or when the free score can't cover what they need tested. Read-only; never buys anything.",
+        "Explain what Bugsniffer Watchdog (14 days free no-card from a free score; US$9/mo 7-day full trial, Watchdog Pro US$29/mo founding) and one-off QA runs (Smoke US$29, Deep US$199) add beyond the free homepage Sniff Score — including 5-min uptime, leaked API keys, closed-loop contact-form tests, 2-way WhatsApp/SMS alerts, AI build-vs-buy trade-offs, and fuller browser QA passes. Call it when the user asks about ongoing monitoring, DIY monitoring vs Watchdog, before a launch, or when the free score can't cover what they need tested. Read-only; never buys anything.",
       inputSchema: z.object({}),
       annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true },
     },

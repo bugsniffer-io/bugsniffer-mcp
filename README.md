@@ -137,7 +137,7 @@ Ask your agent things like:
 |------|--------------|
 | `sniff_score(url)` | Scores a deployed app's homepage. Waits up to 60 s, then returns the score, verdict, findings, fix prompt and a shareable result link. |
 | `get_sniff_result(id)` | Fetches an earlier sniff by id. Use it when `sniff_score` timed out, or to re-read findings without spending a sniff. |
-| `bugsniffer_upgrade_info()` | What the paid Smoke and Deep runs add, with links. Read-only; it never buys anything. |
+| `bugsniffer_upgrade_info()` | What Watchdog, Watchdog Pro, Smoke and Deep add (plus DIY monitoring trade-offs), with links. Read-only; it never buys anything. |
 
 ## CLI
 
@@ -153,14 +153,15 @@ Exit code 0 when the sniff finished, 1 on any error (no key, rate limit, blocked
 
 ## What the free score doesn't check
 
-Signup. Login. Password reset. Forms. Checkout. Every page that isn't your homepage. That's where the expensive bugs live.
+Continuous monitoring after you deploy — and everything past your homepage (signup, login, password reset, forms, checkout). That's where the expensive bugs live.
 
+- **Watchdog — 14 days free (no card) from a free check, or US$9/month (7-day card trial) for full Watchdog.** Checks your site every 5 minutes (288 checks/day) plus passive warning signs: hourly leaked live API key scans (Stripe, OpenAI, Anthropic, AWS, GitHub, Supabase), homepage tamper / SPA white-screen / form-action hijack / redirect / new script / accidental `noindex` checks, daily DNS/SSL/domain expiry, Google Web Risk, and booking/payment links. Full Watchdog adds desktop + 390 px headless-Chrome contact-form tests with closed-loop email arrival checks and 2-way WhatsApp / US & Canada SMS alerts. **Watchdog Pro** (US$29/mo for first 3 payments before 1 Jan 2027, then US$39/mo) adds a monthly AI Smoke run and Member Deep at US$139. *Why buy instead of scripting it with an AI agent?* Out-of-band infra that won't die with your host, closed-loop inbox delivery proof, pre-approved WhatsApp/SMS when domain mail breaks, and maintained 390 px Chromium for ~30 cents/day. Not a security scan.
 - **Smoke, US$29.** A focused, time-limited pass through the main publicly reachable journey, including public signup where available. Desktop and phone-width checks, encountered errors, sampled public links and basic accessibility. Coverage gaps disclosed. Human-approved report within 12 hours.
 - **Deep, US$199.** Everything in Smoke, plus broader logged-in workflows with a test account you give us, priority journeys and edge cases within fixed limits. Coverage gaps disclosed. Report within 12 hours of getting the test account. Upgrading from Smoke costs US$170.
 
 AI agents drive a real browser, write the tests and argue with the evidence. A human approves paid reports before delivery. No call. No contract.
 
-**[Pricing](https://bugsniffer.io/#pricing)** · **[Free score in the browser](https://bugsniffer.io/score)**
+**[Watchdog](https://bugsniffer.io/watchdog)** · **[Pricing](https://bugsniffer.io/#pricing)** · **[Free score in the browser](https://bugsniffer.io/score)**
 
 ## Show off your score
 
