@@ -1,6 +1,6 @@
 {
   "name": "bugsniffer",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Bugsniffer Sniff Score for AI coding agents: an MCP server and CLI that scores your web app's homepage and hands your agent the fixes.",
   "type": "module",
   "bin": {
